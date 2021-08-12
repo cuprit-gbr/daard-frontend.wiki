@@ -5,4 +5,4 @@ https://dai-gn-test.csgis.de/maps/5629/embed
 https://daard-fe.cuprit.net/
 
 ### API URL Backend
-https://daard-dev.cuprit.net/daard/api/
+https://dai-gn-test.csgis.de/daard/api/
